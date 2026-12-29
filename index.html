@@ -1,0 +1,393 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mixed Emotion Clothing | Modern Men's Streetwear</title>
+<meta name="description" content="Discover modern men's streetwear, stylish hoodies, sweatshirts, graphic T-shirts and jeans at Mixed Emotion Clothing.">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: #f7f7f7;
+  color: #171717;
+  line-height: 1.8;
+}
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+nav {
+  background: #111;
+  color: white;
+  padding: 20px 0;
+}
+
+.nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 22px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.hero {
+  background: #171717;
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.hero small {
+  letter-spacing: 5px;
+  color: #aaa;
+  font-weight: 700;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 6vw, 65px);
+  line-height: 1.15;
+  margin: 22px auto;
+  max-width: 850px;
+  font-weight: 900;
+}
+
+.hero p {
+  color: #ccc;
+  max-width: 650px;
+  margin: auto;
+  font-size: 15px;
+}
+
+.btn {
+  display: inline-block;
+  background: white;
+  color: black;
+  padding: 14px 30px;
+  margin-top: 30px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: #bbb;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 900;
+  margin-bottom: 35px;
+}
+
+.categories {
+  padding: 75px 0;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.category {
+  background: white;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,.06);
+}
+
+.category img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+  transition: .4s;
+}
+
+.category:hover img {
+  transform: scale(1.05);
+}
+
+.category h3 {
+  padding: 18px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.article-section {
+  padding: 70px 0;
+  background: white;
+}
+
+.article {
+  max-width: 850px;
+  margin: auto;
+}
+
+.article h2 {
+  font-size: 29px;
+  line-height: 1.35;
+  margin-bottom: 20px;
+  font-weight: 900;
+}
+
+.article h3 {
+  font-size: 21px;
+  margin: 35px 0 12px;
+  font-weight: 800;
+}
+
+.article p {
+  color: #555;
+  font-size: 15px;
+  margin-bottom: 18px;
+}
+
+.article a {
+  color: #111;
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.article ul {
+  margin: 10px 0 20px 25px;
+  color: #555;
+}
+
+.article li {
+  margin-bottom: 8px;
+}
+
+.quote {
+  background: #171717;
+  color: white;
+  padding: 30px;
+  margin: 35px 0;
+  font-size: 20px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.cta {
+  padding: 75px 20px;
+  text-align: center;
+  background: #eaeaea;
+}
+
+.cta h2 {
+  font-size: 32px;
+  font-weight: 900;
+}
+
+.cta p {
+  color: #555;
+  margin-top: 10px;
+}
+
+footer {
+  background: #111;
+  color: #aaa;
+  text-align: center;
+  padding: 30px 15px;
+  font-size: 12px;
+}
+
+footer strong {
+  color: white;
+}
+
+@media(max-width: 850px) {
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 550px) {
+  .nav-inner {
+    flex-direction: column;
+  }
+
+  .nav-links a {
+    margin: 0 7px;
+    font-size: 10px;
+  }
+
+  .hero {
+    padding: 75px 15px;
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .category img {
+    height: 170px;
+  }
+
+  .article h2 {
+    font-size: 24px;
+  }
+
+  .article h3 {
+    font-size: 19px;
+  }
+
+  .article p {
+    font-size: 14px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="container nav-inner">
+    <div class="logo">MIXED EMOTION</div>
+    <div class="nav-links">
+      <a href="https://themixedemotion.com/">Home</a>
+      <a href="#collections">Collections</a>
+      <a href="#about">About</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <small>WELCOME TO MIXED EMOTION</small>
+  <h1>MODERN MEN'S<br>STREETWEAR FASHION</h1>
+  <p>Discover the perfect combination of comfort, confidence and contemporary fashion. Express your personality through every outfit.</p>
+  <a href="https://themixedemotion.com/" class="btn">EXPLORE COLLECTION</a>
+</header>
+
+<section class="categories" id="collections">
+  <div class="container">
+    <h2 class="section-title">EXPLORE OUR STYLE</h2>
+
+    <div class="category-grid">
+      <div class="category">
+        <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600" alt="Men's hoodies">
+        <h3>Hoodies</h3>
+      </div>
+
+      <div class="category">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600" alt="Graphic T-shirts">
+        <h3>T-Shirts</h3>
+      </div>
+
+      <div class="category">
+        <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600" alt="Men's shirts">
+        <h3>Shirts</h3>
+      </div>
+
+      <div class="category">
+        <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=600" alt="Men's jeans">
+        <h3>Jeans</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="article-section" id="about">
+<div class="container article">
+
+<h2>Modern Men's Streetwear: Discover Comfort, Confidence, and Style</h2>
+
+<p>Fashion is more than just wearing clothes; it is a way to express personality, confidence, and individuality. Modern men's fashion has evolved significantly, with streetwear becoming one of the most popular styles around the world. From graphic T-shirts and denim jeans to stylish hoodies and <a href="https://themixedemotion.com/">Men's sweatshirts</a>, today's fashion offers endless possibilities for creating unique everyday outfits.</p>
+
+<h3>The Growing Popularity of Men's Streetwear</h3>
+<p>Streetwear has become an important part of modern fashion because it combines casual comfort with creative designs. It takes inspiration from urban culture, music, sports, and everyday lifestyles.</p>
+<p>Many men prefer streetwear because it allows them to experiment with different outfits without following strict fashion rules. Oversized T-shirts, relaxed-fit jeans, graphic hoodies, cargo pants, and comfortable sneakers are some of the most popular streetwear essentials.</p>
+
+<h3>Why Comfortable Clothing Matters</h3>
+<p>Comfort should always be an important part of fashion. Clothing that feels comfortable makes it easier to enjoy everyday activities while maintaining a stylish appearance.</p>
+<p>When choosing clothes, consider fabric quality, fitting, durability, and overall design. Breathable materials are useful for everyday wear, while relaxed fits provide freedom of movement.</p>
+
+<h3>Essential Clothing Pieces Every Man Should Have</h3>
+
+<p>Building a stylish wardrobe does not require purchasing hundreds of items. Instead, focus on versatile clothing that can be combined in different ways.</p>
+
+<h3>1. Graphic T-Shirts</h3>
+<p>Graphic T-shirts are an excellent choice for men who enjoy creative and expressive designs. They can feature minimal logos, artistic prints, typography, or bold graphics. Pair a graphic T-shirt with denim jeans and sneakers for an effortless casual outfit.</p>
+
+<h3>2. Stylish Hoodies and Sweatshirts</h3>
+<p>Hoodies and sweatshirts are essential pieces for a modern casual wardrobe. They offer a relaxed appearance and can be styled in different ways. Black, white, grey, and neutral-colored sweatshirts are particularly versatile because they match easily with different trousers and footwear.</p>
+
+<h3>3. Denim Jeans</h3>
+<p>Jeans remain one of the most reliable clothing choices for men. They are available in different cuts, including slim-fit, straight-leg, relaxed-fit, and baggy styles. Blue and black denim are timeless options that work with almost any casual top.</p>
+
+<h3>4. Cargo Pants and Joggers</h3>
+<p>Cargo pants and joggers are ideal for creating comfortable everyday outfits. Cargo pants offer a practical design with multiple pockets, while joggers provide a relaxed and sporty appearance.</p>
+
+<h3>How to Create a Modern Streetwear Outfit</h3>
+<p>Creating a fashionable outfit is easier when you understand how different clothing pieces work together. Start with a simple base, such as a plain T-shirt or graphic shirt. Add jeans, cargo pants, or joggers depending on the look you want. Complete your outfit with sneakers and minimal accessories.</p>
+<p>Color coordination also makes a difference. Neutral colors such as black, white, beige, and grey are easy to combine. If you prefer bold fashion, experiment with contrasting colors and graphic designs.</p>
+
+<h3>Fashion Trends Worth Exploring</h3>
+<p>Men's fashion continues to introduce new designs and styling ideas. Oversized clothing, minimalist graphics, relaxed denim, monochrome outfits, and statement prints remain popular choices.</p>
+<p>However, following every trend is not necessary. Instead, choose trends that complement your existing wardrobe. Combining timeless essentials with a few modern pieces can help create a balanced and fashionable appearance.</p>
+
+<h3>The Importance of Personal Style</h3>
+<p>Personal style is different for everyone. Some men prefer simple outfits with neutral colors, while others enjoy bold graphics, unique patterns, and oversized clothing.</p>
+<p>Your clothing choices can reflect your interests, mood, and lifestyle. Fashion should be enjoyable rather than stressful. Experiment with different fits, colors, and combinations until you discover what makes you feel confident.</p>
+
+<h3>Shopping for the Right Clothing</h3>
+<p>Before purchasing new clothing, think about how often you will wear it and whether it matches your existing wardrobe. Look for useful everyday pieces that can be styled in multiple ways. Pay attention to sizing information, product descriptions, fabric details, and care instructions.</p>
+
+<div class="quote">
+  WEAR YOUR STYLE.<br>
+  EXPRESS YOUR EMOTION.
+</div>
+
+<h3>Final Thoughts</h3>
+<p>Modern men's fashion is about finding the right balance between comfort, creativity, and individuality. From graphic T-shirts and stylish sweatshirts to denim jeans and cargo pants, every clothing piece offers an opportunity to express your personal style.</p>
+<p>You do not need an expensive wardrobe to look good. Choose versatile essentials, experiment with different combinations, and wear outfits that make you feel confident.</p>
+
+</div>
+</section>
+
+<section class="cta">
+  <h2>FIND YOUR OWN STYLE</h2>
+  <p>Upgrade your wardrobe with modern men's streetwear.</p>
+  <a href="https://themixedemotion.com/" class="btn" style="background:#111;color:white;">SHOP MIXED EMOTION</a>
+</section>
+
+<footer>
+  <strong>MIXED EMOTION CLOTHING</strong>
+  <p>Wear Your Style. Express Your Emotion.</p>
+  <p>© 2026 Mixed Emotion Clothing. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
